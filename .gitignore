@@ -1,0 +1,32 @@
+# Data (too large for git — download separately)
+data/
+*.csv
+*.zip
+
+# Model artifacts
+outputs/models/
+*.pkl
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
